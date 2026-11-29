@@ -1,6 +1,6 @@
 # Java-Tetris-LPII
 
-Tetris produzido em Java e se utiliza  dos conceitos de POO vistos na disciplina de Linguagem de Programação II.
+Tetris produzido em Java e se utiliza dos conceitos de POO vistos na disciplina de Linguagem de Programação II.
 
 Conta com uso de classe abstrata, encapsulamento, testes unitários, tratamentos de excessões, factories, GUI e comunicação entre classes por interfaces, sendo `ILanguage` implementada por duas classes e utilizadas de maneira polimórfica.
 
@@ -24,7 +24,9 @@ jar cfe Tetris.jar game.MainGame -C bin .
 
 ```bash
 java -cp bin game.MainGame
+```
 
+```bash
 # usando testes unitários
 java -ea -cp bin game.MainGame
 ```
@@ -35,7 +37,8 @@ Duplo clique em `Tetris.jar` ou
 
 ```bash
 java -jar Tetris.jar
-
+```
+```bash
 # usando testes unitários
 java -ea -jar Tetris.jar
 ```
