@@ -3,9 +3,17 @@ package tests;
 import exception.InvalidLevelException;
 import world.Level;
 
+/**
+ * Testes de {@link world.Level} com {@code assert} (execute com {@code -ea}).
+ * É executado por {@link MainGameTest#runAll()}.
+ */
 public class LevelTest {
     
-    public static void increseLevelTest() {
+    /**
+     * Verifica {@link world.Level}: level inicial, exceção em level inválido, incremento até
+     * {@code MAX_LEVEL}, retorno {@code false} ao tentar passar do máximo e tempo de queda de cada extremo.
+     */
+    public static void increaseLevelTest() {
 
         Level level = new Level();
 

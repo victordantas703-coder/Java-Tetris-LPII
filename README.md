@@ -38,12 +38,20 @@ Duplo clique em `Tetris.jar` ou
 ```bash
 java -jar Tetris.jar
 ```
+
 ```bash
 # usando testes unitários
 java -ea -jar Tetris.jar
 ```
 
-## Gerar javadoc
+## Gerar documentação
+
+```bash
+# gera a documentação em HTML na pasta docs/
+javadoc -private -encoding UTF-8 -docencoding UTF-8 -charset UTF-8 -d docs -sourcepath src -subpackages enums:exception:game:gameobject:inputs:language:tests:ui:utils:world -windowtitle "Tetris" -doctitle "Tetris - Linguagem de Programação II"
+```
+
+Para ver a documentação, abra `docs/index.html` no navegador.
 
 ## Controles
 

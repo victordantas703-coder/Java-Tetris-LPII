@@ -1,5 +1,8 @@
 package language;
 
+/**
+ * Textos do jogo em português. Os métodos herdam a documentação de {@link ILanguage}.
+ */
 public class PortugueseLanguage implements ILanguage {
     
     @Override public String getTitleText() { return "TETRIS"; }
