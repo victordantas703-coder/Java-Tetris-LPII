@@ -4,8 +4,16 @@ import exception.InvalidScoreException;
 import world.Score;
 import world.Level;
 
+/**
+ * Testes de {@link world.Score} com {@code assert} (execute com {@code -ea}).
+ * É executado por {@link MainGameTest#runAll()}.
+ */
 public class ScoreTest {
     
+    /**
+     * Verifica a pontuação por linhas: valor inicial, exceção em valores inválidos, valores base de
+     * cada quantidade de linhas, multiplicador por level e detecção do máximo ({@code hasReachedMax}).
+     */
     public static void increaseScoreByLinesTest() {
 
         Score score = new Score();
@@ -48,7 +56,7 @@ public class ScoreTest {
         score.setCurrentScore(0);
         int lastScore = score.getCurrentScore();
         score.increaseScoreByLines(level, Score.SINGLE);
-        assert score.getCurrentScore() == Score.SIGLE_SCORE : "O score deveria ser " + Score.SIGLE_SCORE;
+        assert score.getCurrentScore() == Score.SINGLE_SCORE : "O score deveria ser " + Score.SINGLE_SCORE;
 
         lastScore = score.getCurrentScore();
         score.increaseScoreByLines(level, Score.TRIPLE);
@@ -64,6 +72,10 @@ public class ScoreTest {
 
     }
 
+    /**
+     * Verifica a pontuação da queda rápida: exceção em valores inválidos e soma de 1 ponto por
+     * linha percorrida.
+     */
     public static void increaseScoreBySoftDropTest() {
 
         Score score = new Score();

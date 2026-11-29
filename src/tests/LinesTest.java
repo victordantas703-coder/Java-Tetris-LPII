@@ -3,8 +3,16 @@ package tests;
 import exception.InvalidLinesException;
 import world.Lines;
 
+/**
+ * Testes de {@link world.Lines} com {@code assert} (execute com {@code -ea}).
+ * É executado por {@link MainGameTest#runAll()}.
+ */
 public class LinesTest {
     
+    /**
+     * Verifica {@link world.Lines}: valor inicial, exceção em contador ou quantidade de linhas
+     * inválidos, soma de 1 a 4 linhas e limite em {@code MAX_LINES}.
+     */
     public static void increaseLinesTest() {
 
         Lines lines = new Lines();
