@@ -11,7 +11,13 @@ Versão do JDK utilizada: `26.0.2.1`
 ## Compilar
 
 ```bash
-# na pasta do projeto
+# clonar projeto
+git clone https://github.com/victordantas703-coder/Java-Tetris-LPII.git
+
+# acessar pasta do projeto
+cd Java-Tetris-LPII
+
+# compilar
 javac -encoding UTF-8 -sourcepath src -d bin src/game/MainGame.java
 
 # gerar o .jar
@@ -52,13 +58,3 @@ javadoc -private -encoding UTF-8 -docencoding UTF-8 -charset UTF-8 -d docs -sour
 ```
 
 Para ver a documentação, abra `docs/index.html` no navegador.
-
-## Controles
-
-| Tecla | Ação |
-| --- | --- |
-| ← / → | mover |
-| ↓ | queda rápida |
-| Enter | start / pause |
-| Z | girar no sentido horário |
-| X | girar no sentido anti-horário |
