@@ -8,7 +8,7 @@ import exception.InvalidScoreException;
  *
  * <p>A pontuação vem de duas fontes:
  * <ul>
- *   <li>linhas completadas: valor base ({@value #SIGLE_SCORE}, {@value #DOUBLE_SCORE},
+ *   <li>linhas completadas: valor base ({@value #SINGLE_SCORE}, {@value #DOUBLE_SCORE},
  *       {@value #TRIPLE_SCORE} ou {@value #TETRIS_SCORE}) multiplicado por {@code level + 1}
  *       ({@link #increaseScoreByLines(Level, int)});</li>
  *   <li>queda rápida: 1 ponto por linha percorrida, sem multiplicar por level
