@@ -1,4 +1,6 @@
+# Diagrama de Sequência
 
+```mermaid
 sequenceDiagram
     actor Jogador
     participant GUI as GUIRenderer
@@ -79,3 +81,4 @@ sequenceDiagram
         Jogo->>GUI: showGameOver()
         GUI-->>Jogador: Exibe pontuação final
     end
+```
